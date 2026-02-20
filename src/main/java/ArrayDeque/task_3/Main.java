@@ -5,12 +5,12 @@ public class Main {
     // добавьте элементы в начало и конец, извлеките из обоих концов.
     public static void main(String[] args) {
         Queue queue= new Queue();
-        queue.addElementToTheTop(3);
-        queue.addElementToTheTop(5);
-        queue.addElementToTheTop(7);
-        queue.addElementToTheEnd(2);
-        queue.addElementToTheEnd(4);
-        queue.addElementToTheEnd(6);
+        queue.addLast(3);
+        queue.addLast(5);
+        queue.addLast(7);
+        queue.addFirst(2);
+        queue.addFirst(4);
+        queue.addFirst(6);
         queue.printElements();
         queue.removeElementFromTheTop();
         queue.removeElementFromTheEnd();

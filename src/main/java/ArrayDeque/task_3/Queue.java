@@ -8,10 +8,10 @@ public class Queue {
     public Queue() {
         this.deque = new ArrayDeque<>();
     }
-    public void addElementToTheTop(int number) {
+    public void addLast(int number) {
         deque.addLast(number);
     }
-    public void addElementToTheEnd(int number) {
+    public void addFirst(int number) {
         deque.addFirst(number);
     }
     public void printElements(){

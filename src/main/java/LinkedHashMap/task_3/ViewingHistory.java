@@ -10,11 +10,9 @@ public class ViewingHistory {
         this.map = new LinkedHashMap<>();
     }
     public void addPair(String identifier, String name) {
-            if (map.size() < 11) {
-                map.put(identifier, name);
-            } else {
-                map.remove(map.keySet().iterator().next());
-                map.put(identifier, name);
+        map.put(identifier, name);
+        if (map.size() > 10) {
+            map.remove(map.keySet().iterator().next());
             }
         }
         public void printHistory() {
